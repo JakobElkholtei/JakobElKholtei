@@ -1,16 +1,13 @@
-## Hi there 👋
+# Jakob El Kholtei, PhD
 
-<!--
-**JakobElkholtei/JakobElKholtei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computational biologist building pipelines and machine learning models for single-cell, spatial and multi-modal omics data.
 
-Here are some ideas to get you started:
+The projects below were developed in teams and are hosted by the labs. My contributions:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[weMERFISH](LINK)** (Science, 2026): co-developed the method and built the analysis pipeline, from raw images to segmentation, decoding of 500 genes and integration with scRNA-seq and ATAC-seq.
+- **[Liver zonation in space and time](LINK)** (Nature Metabolism, 2021, co-first author): built the scRNA-seq analysis and integration pipeline.
+- **[MERLoT](LINK)** (Nucleic Acids Research, 2019): implemented and tested the R package for reconstructing lineage trees from scRNA-seq data.
+
+Python (scverse, PyTorch), R, Snakemake
+
+[Google Scholar](https://scholar.google.com/citations?user=CF7vOHkAAAAJ&hl=en) | [LinkedIn](https://www.linkedin.com/in/jakob-el-kholtei-phd-154206118/)
